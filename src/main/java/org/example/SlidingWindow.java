@@ -2,6 +2,10 @@ package org.example;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+
+//https://www.geeksforgeeks.org/window-sliding-technique/?ref=header_ind
+
+
 public class SlidingWindow {
     public static int maxSubArray(int[] arr, int k){
         int n = arr.length;
